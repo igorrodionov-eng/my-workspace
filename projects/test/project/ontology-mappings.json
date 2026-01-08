@@ -1,0 +1,23 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb82b"
+    },
+    "name" : "reverse",
+    "source" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "target" : {
+      "id" : "695fc5c4fe1865493eedb827",
+      "name" : "destination"
+    },
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "ontology-mappings",
+    "created" : "2026-01-08T14:57:08.09557379Z",
+    "updated" : "2026-01-08T16:25:03.633114073Z"
+  }
+]

@@ -1,0 +1,13 @@
+
+pipeline:
+  target: destination
+  outputs:
+    destination:
+      type: postgres
+      host: "{{ var('host') }}"
+      port: "{{ var('port') }}"
+      dbname: "{{ var('db') }}"
+      schema: "{{ var('destination_schema') }}"
+      user: "{{ var('user') }}"
+      password: "{{ var('password') }}"
+      threads: 4

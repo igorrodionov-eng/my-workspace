@@ -1,0 +1,507 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86a"
+    },
+    "name" : "ISA_LOOP",
+    "aliases" : [
+      "Interchange Control Header"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP"
+    ],
+    "created" : "2026-01-08T15:00:03.035730797Z",
+    "updated" : "2026-01-08T15:00:15.807271124Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86b"
+    },
+    "name" : "GS_LOOP",
+    "aliases" : [
+      "Functional Group Header"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP"
+    ],
+    "created" : "2026-01-08T15:00:03.035824901Z",
+    "updated" : "2026-01-08T15:00:15.823417012Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86c"
+    },
+    "name" : "ST_LOOP",
+    "aliases" : [
+      "Transaction Set Header"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP"
+    ],
+    "created" : "2026-01-08T15:00:03.035914505Z",
+    "updated" : "2026-01-08T15:00:15.784189999Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86d"
+    },
+    "name" : "1000A.PER",
+    "aliases" : [
+      "Payer Identification.Payer Technical Contact Information"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "1000A.PER"
+    ],
+    "created" : "2026-01-08T15:00:03.035939406Z",
+    "updated" : "2026-01-08T15:00:15.779798385Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86e"
+    },
+    "name" : "1000B.REF",
+    "aliases" : [
+      "Payee Identification.Payee Additional Identification"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "1000B.REF"
+    ],
+    "created" : "2026-01-08T15:00:03.035955507Z",
+    "updated" : "2026-01-08T15:00:21.274145755Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb86f"
+    },
+    "name" : "2000",
+    "aliases" : [
+      "Header Number"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000"
+    ],
+    "created" : "2026-01-08T15:00:03.035989409Z",
+    "updated" : "2026-01-08T15:00:15.745796927Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb870"
+    },
+    "name" : "2100",
+    "aliases" : [
+      "Claim Payment Information"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100"
+    ],
+    "created" : "2026-01-08T15:00:03.036003009Z",
+    "updated" : "2026-01-08T15:00:15.752357047Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb871"
+    },
+    "name" : "2100.PER",
+    "aliases" : [
+      "Claim Payment Information.Claim Contact Information"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2100.PER"
+    ],
+    "created" : "2026-01-08T15:00:03.03602041Z",
+    "updated" : "2026-01-08T15:00:15.755275789Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb872"
+    },
+    "name" : "2100.REF",
+    "aliases" : [
+      "Claim Payment Information.Other Claim Related Identification"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2100.REF"
+    ],
+    "created" : "2026-01-08T15:00:03.036033911Z",
+    "updated" : "2026-01-08T15:00:15.878323889Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb873"
+    },
+    "name" : "2100.AMT",
+    "aliases" : [
+      "Claim Payment Information.Claim Supplemental Information"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2100.AMT"
+    ],
+    "created" : "2026-01-08T15:00:03.036048911Z",
+    "updated" : "2026-01-08T15:00:21.279625734Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb874"
+    },
+    "name" : "2110",
+    "aliases" : [
+      "Service Payment Information"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2110"
+    ],
+    "created" : "2026-01-08T15:00:03.036066212Z",
+    "updated" : "2026-01-08T15:00:15.833396798Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb875"
+    },
+    "name" : "2110.CAS",
+    "aliases" : [
+      "Service Payment Information.Service Adjustment"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2110",
+      "2110.CAS"
+    ],
+    "created" : "2026-01-08T15:00:03.036082313Z",
+    "updated" : "2026-01-08T15:00:21.285403828Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb876"
+    },
+    "name" : "2110.DTM",
+    "aliases" : [
+      "Service Payment Information.Service Date"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2110",
+      "2110.DTM"
+    ],
+    "created" : "2026-01-08T15:00:03.036093213Z",
+    "updated" : "2026-01-08T15:00:15.797245736Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc673fe1865493eedb877"
+    },
+    "name" : "2110.AMT",
+    "aliases" : [
+      "Service Payment Information.Service Supplemental Amount"
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "ds" : {
+      "id" : "695fc612fe1865493eedb84e",
+      "name" : "source"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "bucket" : "cartographer",
+    "hierarchy" : [
+      "ISA_LOOP",
+      "GS_LOOP",
+      "ST_LOOP",
+      "2000",
+      "2100",
+      "2110",
+      "2110.AMT"
+    ],
+    "created" : "2026-01-08T15:00:03.036107714Z",
+    "updated" : "2026-01-08T15:00:21.297463342Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc69afe1865493eedcd67"
+    },
+    "name" : "Header",
+    "aliases" : [
+    ],
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb827",
+      "name" : "destination"
+    },
+    "ds" : {
+      "id" : "695fc687fe1865493eedcd5a",
+      "name" : "destination"
+    },
+    "status" : "active",
+    "dictionary" : false,
+    "attributes" : {
+      
+    },
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entities",
+    "hierarchy" : [
+    ],
+    "created" : "2026-01-08T15:00:42.503278664Z",
+    "updated" : "2026-01-08T15:09:46.952717138Z"
+  }
+]

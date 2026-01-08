@@ -1,0 +1,51 @@
+
+# Name your project! Project names should contain only lowercase characters
+# and underscores. A good package name should reflect your organization's
+# name or the intended use of these models
+name: 'project'
+version: '1.0.0'
+config-version: 2
+
+models:
+  project:
+    # destination models schema is still the same as profiles.yml
+    # custom schema is concatenated to destination schema
+    source:
+      +unlogged: true
+      +schema: "{{ var('source_schema') }}"
+      +materialized: table
+      +full_refresh: true
+    destination:
+      # materialize all models as tables
+      # optimize later to materialize only tables with generators and references to them
+      +materialized: "{{ var('materialization') }}"
+      +incremental_strategy: append
+      +full_refresh: "{{ var('full_refresh') }}"
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'pipeline'
+
+# These configurations specify where dbt should look for different types of files.
+# The `model-paths` config, for example, states that models in this project can be
+# found in the "models/" directory. You probably won't need to change these!
+model-paths: ["models"]
+
+# Store packages outisde to chain dbt deps and run
+# packages-install-path: '../dbt_packages'
+
+# Enable quoting for all databases
+quoting:
+  database: true
+  schema: true
+  identifier: true
+
+vars:
+  # Schema where we do data transformations
+  # Be careful: it is used in function definitions
+  semantic_schema: "{{ target.schema }}_{{ var('source_schema') }}"
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+  
+

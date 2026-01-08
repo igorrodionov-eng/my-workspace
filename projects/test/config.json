@@ -1,0 +1,1034 @@
+{
+  "sources" : [
+    {
+      "root" : "abfs://cartographer/demo/file835/Example%204%20Claim%20Adjustment%20Reason%20Code%2045.x12",
+      "pattern" : ".+",
+      "encoding" : "UTF-8",
+      "recursive" : false,
+      "skip" : true,
+      "transaction" : "ANSI835_5010_X221",
+      "validation" : "Strict validation",
+      "_id" : "695fc612fe1865493eedb848",
+      "name" : "cc-574243479185710",
+      "label" : "connector-configurations",
+      "description" : "",
+      "engine" : "x12",
+      "project" : {
+        "id" : "695fc5c4fe1865493eedb81b",
+        "name" : "TEST"
+      },
+      "workspace" : {
+        "id" : "695fc44bfe1865493eedb51b",
+        "name" : "My Workspace"
+      },
+      "created" : "2026-01-08T14:58:26.527928564Z",
+      "updated" : "2026-01-08T14:59:47.745856056Z",
+      "parent" : {
+        "id" : "695fc627fe1865493eedb853",
+        "name" : "Azure"
+      }
+    }
+  ],
+  "target" : {
+    "db" : {
+      "name" : "Warehouse",
+      "pattern" : ".+",
+      "url" : "jdbc:postgresql://host.docker.internal:5432/datuum",
+      "label" : "connector-configurations",
+      "skip" : false,
+      "workspace" : {
+        "id" : "695fc44bfe1865493eedb51b",
+        "name" : "My Workspace"
+      },
+      "use" : "Tables and Views",
+      "engine" : "postgres",
+      "database" : "datuum",
+      "parent" : {
+        "id" : "695fc5d4fe1865493eedb82e",
+        "name" : "stage-area"
+      },
+      "username" : "datuum",
+      "project" : {
+        "id" : "695fc5c4fe1865493eedb81b",
+        "name" : "TEST"
+      },
+      "description" : "",
+      "_id" : "695fc603fe1865493eedb83b",
+      "schema" : "prj_695fc5edb81b",
+      "updated" : "2026-01-08T14:58:13.328137348Z",
+      "created" : "2026-01-08T14:58:11.722923811Z",
+      "password" : ""
+    },
+    "source" : {
+      "entity_names" : {
+        "ISA_LOOP" : "695fc673fe1865493eedb86a",
+        "2110" : "695fc673fe1865493eedb874",
+        "2100.PER" : "695fc673fe1865493eedb871",
+        "1000A.PER" : "695fc673fe1865493eedb86d",
+        "GS_LOOP" : "695fc673fe1865493eedb86b",
+        "2100.REF" : "695fc673fe1865493eedb872",
+        "2100.AMT" : "695fc673fe1865493eedb873",
+        "2110.DTM" : "695fc673fe1865493eedb876",
+        "2000" : "695fc673fe1865493eedb86f",
+        "2100" : "695fc673fe1865493eedb870",
+        "ST_LOOP" : "695fc673fe1865493eedb86c",
+        "2110.AMT" : "695fc673fe1865493eedb877",
+        "2110.CAS" : "695fc673fe1865493eedb875",
+        "1000B.REF" : "695fc673fe1865493eedb86e"
+      },
+      "property_names" : {
+        "2110.CAS" : {
+          "CAS09" : [
+            "695fc675fe1865493eedb8e7"
+          ],
+          "CAS12" : [
+            "695fc675fe1865493eedb8ea"
+          ],
+          "CAS19" : [
+            "695fc675fe1865493eedb8f1"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedb8dc"
+          ],
+          "CAS16" : [
+            "695fc675fe1865493eedb8ee"
+          ],
+          "CAS11" : [
+            "695fc675fe1865493eedb8e9"
+          ],
+          "CAS06" : [
+            "695fc675fe1865493eedb8e4"
+          ],
+          "CAS10" : [
+            "695fc675fe1865493eedb8e8"
+          ],
+          "CAS17" : [
+            "695fc675fe1865493eedb8ef"
+          ],
+          "CAS18" : [
+            "695fc675fe1865493eedb8f0"
+          ],
+          "CAS13" : [
+            "695fc675fe1865493eedb8eb"
+          ],
+          "CAS03" : [
+            "695fc675fe1865493eedb8e1"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedb8f3"
+          ],
+          "CAS04" : [
+            "695fc675fe1865493eedb8e2"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedb8f2"
+          ],
+          "CAS15" : [
+            "695fc675fe1865493eedb8ed"
+          ],
+          "CAS05" : [
+            "695fc675fe1865493eedb8e3"
+          ],
+          "CAS08" : [
+            "695fc675fe1865493eedb8e6"
+          ],
+          "__2110__" : [
+            "695fc675fe1865493eedb8de"
+          ],
+          "CAS01" : [
+            "695fc675fe1865493eedb8df"
+          ],
+          "CAS02" : [
+            "695fc675fe1865493eedb8e0"
+          ],
+          "CAS14" : [
+            "695fc675fe1865493eedb8ec"
+          ],
+          "CAS07" : [
+            "695fc675fe1865493eedb8e5"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedb8dd"
+          ]
+        },
+        "2100.PER" : {
+          "PER07" : [
+            "695fc675fe1865493eedc0a8"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedc0ac"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc096"
+          ],
+          "PER06" : [
+            "695fc675fe1865493eedc0a6"
+          ],
+          "PER01" : [
+            "695fc675fe1865493eedc09c"
+          ],
+          "PER05" : [
+            "695fc675fe1865493eedc0a4"
+          ],
+          "PER09" : [
+            "695fc675fe1865493eedc0ab"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc098"
+          ],
+          "PER02" : [
+            "695fc675fe1865493eedc09f"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc0ad"
+          ],
+          "PER03" : [
+            "695fc675fe1865493eedc0a1"
+          ],
+          "PER08" : [
+            "695fc675fe1865493eedc0aa"
+          ],
+          "__2100__" : [
+            "695fc675fe1865493eedc09a"
+          ],
+          "PER04" : [
+            "695fc675fe1865493eedc0a2"
+          ]
+        },
+        "2100.AMT" : {
+          "__source__" : [
+            "695fc675fe1865493eedbc73"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedbc6d"
+          ],
+          "AMT03" : [
+            "695fc675fe1865493eedbc72"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedbc74"
+          ],
+          "__2100__" : [
+            "695fc675fe1865493eedbc6f"
+          ],
+          "AMT01" : [
+            "695fc675fe1865493eedbc70"
+          ],
+          "AMT02" : [
+            "695fc675fe1865493eedbc71"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedbc6e"
+          ]
+        },
+        "1000A.PER" : {
+          "PER07" : [
+            "695fc675fe1865493eedbcc7"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedbcca"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedbcbe"
+          ],
+          "PER06" : [
+            "695fc675fe1865493eedbcc6"
+          ],
+          "PER01" : [
+            "695fc675fe1865493eedbcc1"
+          ],
+          "PER05" : [
+            "695fc675fe1865493eedbcc5"
+          ],
+          "__ST_LOOP__" : [
+            "695fc675fe1865493eedbcc0"
+          ],
+          "PER09" : [
+            "695fc675fe1865493eedbcc9"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedbcbf"
+          ],
+          "PER02" : [
+            "695fc675fe1865493eedbcc2"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedbccb"
+          ],
+          "PER04" : [
+            "695fc675fe1865493eedbcc4"
+          ],
+          "PER03" : [
+            "695fc675fe1865493eedbcc3"
+          ],
+          "PER08" : [
+            "695fc675fe1865493eedbcc8"
+          ]
+        },
+        "ISA_LOOP" : {
+          "IEA.IEA01" : [
+            "695fc675fe1865493eedc317"
+          ],
+          "ISA.ISA06" : [
+            "695fc675fe1865493eedc30c"
+          ],
+          "ISA.ISA16" : [
+            "695fc675fe1865493eedc316"
+          ],
+          "ISA.ISA10" : [
+            "695fc675fe1865493eedc310"
+          ],
+          "ISA.ISA07" : [
+            "695fc675fe1865493eedc30d"
+          ],
+          "ISA.ISA14" : [
+            "695fc675fe1865493eedc314"
+          ],
+          "ISA.ISA04" : [
+            "695fc675fe1865493eedc30a"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc306"
+          ],
+          "ISA.ISA01" : [
+            "695fc675fe1865493eedc307"
+          ],
+          "ISA.ISA05" : [
+            "695fc675fe1865493eedc30b"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc31a"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedc319"
+          ],
+          "ISA.ISA13" : [
+            "695fc675fe1865493eedc313"
+          ],
+          "ISA.ISA02" : [
+            "695fc675fe1865493eedc308"
+          ],
+          "ISA.ISA12" : [
+            "695fc675fe1865493eedc312"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc305"
+          ],
+          "IEA.IEA02" : [
+            "695fc675fe1865493eedc318"
+          ],
+          "ISA.ISA15" : [
+            "695fc675fe1865493eedc315"
+          ],
+          "ISA.ISA03" : [
+            "695fc675fe1865493eedc309"
+          ],
+          "ISA.ISA11" : [
+            "695fc675fe1865493eedc311"
+          ],
+          "ISA.ISA09" : [
+            "695fc675fe1865493eedc30f"
+          ],
+          "ISA.ISA08" : [
+            "695fc675fe1865493eedc30e"
+          ]
+        },
+        "GS_LOOP" : {
+          "GS.GS08" : [
+            "695fc675fe1865493eedc495"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc48b"
+          ],
+          "GE.GE02" : [
+            "695fc675fe1865493eedc497"
+          ],
+          "GS.GS01" : [
+            "695fc675fe1865493eedc48e"
+          ],
+          "GS.GS06" : [
+            "695fc675fe1865493eedc493"
+          ],
+          "GS.GS04" : [
+            "695fc675fe1865493eedc491"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc48c"
+          ],
+          "GS.GS02" : [
+            "695fc675fe1865493eedc48f"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc499"
+          ],
+          "__ISA_LOOP__" : [
+            "695fc675fe1865493eedc48d"
+          ],
+          "GS.GS03" : [
+            "695fc675fe1865493eedc490"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedc498"
+          ],
+          "GE.GE01" : [
+            "695fc675fe1865493eedc496"
+          ],
+          "GS.GS07" : [
+            "695fc675fe1865493eedc494"
+          ],
+          "GS.GS05" : [
+            "695fc675fe1865493eedc492"
+          ]
+        },
+        "2000" : {
+          "__source__" : [
+            "695fc675fe1865493eedb938"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedb933"
+          ],
+          "LX.LX01" : [
+            "695fc675fe1865493eedb937"
+          ],
+          "__ST_LOOP__" : [
+            "695fc675fe1865493eedb935"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedb934"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedb939"
+          ]
+        },
+        "ST_LOOP" : {
+          "HEADER.1000A.N4.N405" : [
+            "695fc676fe1865493eedc7a4"
+          ],
+          "HEADER.TRN.TRN04" : [
+            "695fc676fe1865493eedc78e"
+          ],
+          "HEADER.REF_EV.REF02" : [
+            "695fc676fe1865493eedc790"
+          ],
+          "HEADER.BPR.BPR17" : [
+            "695fc676fe1865493eedc786"
+          ],
+          "ST.ST01" : [
+            "695fc676fe1865493eedc771"
+          ],
+          "__source__" : [
+            "695fc676fe1865493eedc7c8"
+          ],
+          "SE.SE01" : [
+            "695fc676fe1865493eedc774"
+          ],
+          "HEADER.1000A.N1.N103" : [
+            "695fc676fe1865493eedc79a"
+          ],
+          "HEADER.1000A.PER_CX.PER09" : [
+            "695fc676fe1865493eedc7af"
+          ],
+          "HEADER.REF_EV.REF03" : [
+            "695fc676fe1865493eedc791"
+          ],
+          "HEADER.DTM.DTM03" : [
+            "695fc676fe1865493eedc794"
+          ],
+          "HEADER.BPR.BPR11" : [
+            "695fc676fe1865493eedc780"
+          ],
+          "HEADER.BPR.BPR04" : [
+            "695fc676fe1865493eedc779"
+          ],
+          "HEADER.TRN.TRN02" : [
+            "695fc676fe1865493eedc78c"
+          ],
+          "HEADER.1000A.PER_IC.PER04" : [
+            "695fc676fe1865493eedc7b3"
+          ],
+          "HEADER.BPR.BPR20" : [
+            "695fc676fe1865493eedc789"
+          ],
+          "HEADER.1000B.N1.N102" : [
+            "695fc676fe1865493eedc7ba"
+          ],
+          "HEADER.1000B.N4.N402" : [
+            "695fc676fe1865493eedc7c2"
+          ],
+          "HEADER.1000B.N4.N405" : [
+            "695fc676fe1865493eedc7c5"
+          ],
+          "HEADER.DTM.DTM06" : [
+            "695fc676fe1865493eedc797"
+          ],
+          "HEADER.BPR.BPR15" : [
+            "695fc676fe1865493eedc784"
+          ],
+          "ST.ST02" : [
+            "695fc676fe1865493eedc772"
+          ],
+          "HEADER.BPR.BPR09" : [
+            "695fc676fe1865493eedc77e"
+          ],
+          "__ID__" : [
+            "695fc676fe1865493eedc76e"
+          ],
+          "HEADER.1000A.PER_CX.PER02" : [
+            "695fc676fe1865493eedc7a8"
+          ],
+          "HEADER.1000B.N1.N105" : [
+            "695fc676fe1865493eedc7bd"
+          ],
+          "HEADER.1000A.PER_IC.PER02" : [
+            "695fc676fe1865493eedc7b1"
+          ],
+          "HEADER.BPR.BPR14" : [
+            "695fc676fe1865493eedc783"
+          ],
+          "HEADER.DTM.DTM04" : [
+            "695fc676fe1865493eedc795"
+          ],
+          "HEADER.1000A.PER_CX.PER06" : [
+            "695fc676fe1865493eedc7ac"
+          ],
+          "HEADER.BPR.BPR07" : [
+            "695fc676fe1865493eedc77c"
+          ],
+          "__GS_LOOP__" : [
+            "695fc676fe1865493eedc770"
+          ],
+          "HEADER.1000B.N1.N101" : [
+            "695fc676fe1865493eedc7b9"
+          ],
+          "HEADER.1000A.N1.N102" : [
+            "695fc676fe1865493eedc799"
+          ],
+          "HEADER.BPR.BPR10" : [
+            "695fc676fe1865493eedc77f"
+          ],
+          "HEADER.BPR.BPR03" : [
+            "695fc676fe1865493eedc778"
+          ],
+          "HEADER.1000A.PER_IC.PER05" : [
+            "695fc676fe1865493eedc7b4"
+          ],
+          "HEADER.BPR.BPR21" : [
+            "695fc676fe1865493eedc78a"
+          ],
+          "HEADER.1000A.PER_CX.PER05" : [
+            "695fc676fe1865493eedc7ab"
+          ],
+          "HEADER.1000B.N3.N302" : [
+            "695fc676fe1865493eedc7c0"
+          ],
+          "HEADER.1000A.N1.N106" : [
+            "695fc676fe1865493eedc79d"
+          ],
+          "HEADER.1000A.PER_IC.PER01" : [
+            "695fc676fe1865493eedc7b0"
+          ],
+          "HEADER.1000A.PER_CX.PER01" : [
+            "695fc676fe1865493eedc7a7"
+          ],
+          "HEADER.1000A.N4.N404" : [
+            "695fc676fe1865493eedc7a3"
+          ],
+          "HEADER.1000A.PER_CX.PER07" : [
+            "695fc676fe1865493eedc7ad"
+          ],
+          "HEADER.1000A.PER_IC.PER06" : [
+            "695fc676fe1865493eedc7b5"
+          ],
+          "HEADER.BPR.BPR18" : [
+            "695fc676fe1865493eedc787"
+          ],
+          "HEADER.1000B.N4.N401" : [
+            "695fc676fe1865493eedc7c1"
+          ],
+          "HEADER.TRN.TRN01" : [
+            "695fc676fe1865493eedc78b"
+          ],
+          "HEADER.1000A.N3.N302" : [
+            "695fc676fe1865493eedc79f"
+          ],
+          "HEADER.BPR.BPR13" : [
+            "695fc676fe1865493eedc782"
+          ],
+          "HEADER.BPR.BPR02" : [
+            "695fc676fe1865493eedc777"
+          ],
+          "HEADER.1000A.N1.N101" : [
+            "695fc676fe1865493eedc798"
+          ],
+          "HEADER.1000B.N4.N404" : [
+            "695fc676fe1865493eedc7c4"
+          ],
+          "HEADER.1000A.N4.N403" : [
+            "695fc676fe1865493eedc7a2"
+          ],
+          "HEADER.1000B.N1.N104" : [
+            "695fc676fe1865493eedc7bc"
+          ],
+          "HEADER.1000A.PER_IC.PER03" : [
+            "695fc676fe1865493eedc7b2"
+          ],
+          "HEADER.DTM.DTM05" : [
+            "695fc676fe1865493eedc796"
+          ],
+          "ST.ST03" : [
+            "695fc676fe1865493eedc773"
+          ],
+          "HEADER.DTM.DTM02" : [
+            "695fc676fe1865493eedc793"
+          ],
+          "HEADER.DTM.DTM01" : [
+            "695fc676fe1865493eedc792"
+          ],
+          "HEADER.1000A.PER_IC.PER07" : [
+            "695fc676fe1865493eedc7b6"
+          ],
+          "HEADER.1000A.PER_CX.PER04" : [
+            "695fc676fe1865493eedc7aa"
+          ],
+          "HEADER.1000A.N1.N105" : [
+            "695fc676fe1865493eedc79c"
+          ],
+          "HEADER.1000B.N3.N301" : [
+            "695fc676fe1865493eedc7bf"
+          ],
+          "HEADER.BPR.BPR06" : [
+            "695fc676fe1865493eedc77b"
+          ],
+          "__INDEX__" : [
+            "695fc676fe1865493eedc76f"
+          ],
+          "HEADER.1000A.N4.N407" : [
+            "695fc676fe1865493eedc7a6"
+          ],
+          "HEADER.1000A.N4.N402" : [
+            "695fc676fe1865493eedc7a1"
+          ],
+          "HEADER.BPR.BPR19" : [
+            "695fc676fe1865493eedc788"
+          ],
+          "HEADER.1000A.PER_IC.PER09" : [
+            "695fc676fe1865493eedc7b8"
+          ],
+          "HEADER.1000B.N4.N403" : [
+            "695fc676fe1865493eedc7c3"
+          ],
+          "HEADER.1000B.N1.N103" : [
+            "695fc676fe1865493eedc7bb"
+          ],
+          "HEADER.1000B.N4.N407" : [
+            "695fc676fe1865493eedc7c7"
+          ],
+          "HEADER.REF_EV.REF01" : [
+            "695fc676fe1865493eedc78f"
+          ],
+          "HEADER.BPR.BPR12" : [
+            "695fc676fe1865493eedc781"
+          ],
+          "HEADER.1000A.N3.N301" : [
+            "695fc676fe1865493eedc79e"
+          ],
+          "HEADER.BPR.BPR01" : [
+            "695fc676fe1865493eedc776"
+          ],
+          "HEADER.1000A.PER_CX.PER08" : [
+            "695fc676fe1865493eedc7ae"
+          ],
+          "__bucket__" : [
+            "695fc676fe1865493eedc7c9"
+          ],
+          "HEADER.1000B.N1.N106" : [
+            "695fc676fe1865493eedc7be"
+          ],
+          "SE.SE02" : [
+            "695fc676fe1865493eedc775"
+          ],
+          "HEADER.1000A.N4.N401" : [
+            "695fc676fe1865493eedc7a0"
+          ],
+          "HEADER.1000B.N4.N406" : [
+            "695fc676fe1865493eedc7c6"
+          ],
+          "HEADER.BPR.BPR16" : [
+            "695fc676fe1865493eedc785"
+          ],
+          "HEADER.BPR.BPR05" : [
+            "695fc676fe1865493eedc77a"
+          ],
+          "HEADER.TRN.TRN03" : [
+            "695fc676fe1865493eedc78d"
+          ],
+          "HEADER.1000A.PER_CX.PER03" : [
+            "695fc676fe1865493eedc7a9"
+          ],
+          "HEADER.1000A.N4.N406" : [
+            "695fc676fe1865493eedc7a5"
+          ],
+          "HEADER.1000A.PER_IC.PER08" : [
+            "695fc676fe1865493eedc7b7"
+          ],
+          "HEADER.1000A.N1.N104" : [
+            "695fc676fe1865493eedc79b"
+          ],
+          "HEADER.BPR.BPR08" : [
+            "695fc676fe1865493eedc77d"
+          ]
+        },
+        "2110.DTM" : {
+          "__source__" : [
+            "695fc675fe1865493eedc256"
+          ],
+          "DTM02" : [
+            "695fc675fe1865493eedc251"
+          ],
+          "DTM05" : [
+            "695fc675fe1865493eedc254"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc24d"
+          ],
+          "__2110__" : [
+            "695fc675fe1865493eedc24f"
+          ],
+          "DTM03" : [
+            "695fc675fe1865493eedc252"
+          ],
+          "DTM04" : [
+            "695fc675fe1865493eedc253"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc257"
+          ],
+          "DTM06" : [
+            "695fc675fe1865493eedc255"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc24e"
+          ],
+          "DTM01" : [
+            "695fc675fe1865493eedc250"
+          ]
+        },
+        "2110.AMT" : {
+          "__source__" : [
+            "695fc675fe1865493eedbfd7"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedbfd1"
+          ],
+          "__2110__" : [
+            "695fc675fe1865493eedbfd3"
+          ],
+          "AMT03" : [
+            "695fc675fe1865493eedbfd6"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedbfd8"
+          ],
+          "AMT01" : [
+            "695fc675fe1865493eedbfd4"
+          ],
+          "AMT02" : [
+            "695fc675fe1865493eedbfd5"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedbfd2"
+          ]
+        },
+        "2110" : {
+          "__source__" : [
+            "695fc675fe1865493eedc546"
+          ],
+          "SVC.SVC01-08" : [
+            "695fc675fe1865493eedc538"
+          ],
+          "SVC.SVC01-02" : [
+            "695fc675fe1865493eedc532"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc52e"
+          ],
+          "SVC.SVC01-03" : [
+            "695fc675fe1865493eedc533"
+          ],
+          "SVC.SVC06-01" : [
+            "695fc675fe1865493eedc53d"
+          ],
+          "SVC.SVC06-03" : [
+            "695fc675fe1865493eedc53f"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc52f"
+          ],
+          "SVC.SVC02" : [
+            "695fc675fe1865493eedc539"
+          ],
+          "SVC.SVC01-01" : [
+            "695fc675fe1865493eedc531"
+          ],
+          "SVC.SVC06-04" : [
+            "695fc675fe1865493eedc540"
+          ],
+          "SVC.SVC01-06" : [
+            "695fc675fe1865493eedc536"
+          ],
+          "SVC.SVC06-08" : [
+            "695fc675fe1865493eedc544"
+          ],
+          "SVC.SVC05" : [
+            "695fc675fe1865493eedc53c"
+          ],
+          "SVC.SVC04" : [
+            "695fc675fe1865493eedc53b"
+          ],
+          "SVC.SVC06-05" : [
+            "695fc675fe1865493eedc541"
+          ],
+          "SVC.SVC03" : [
+            "695fc675fe1865493eedc53a"
+          ],
+          "SVC.SVC06-06" : [
+            "695fc675fe1865493eedc542"
+          ],
+          "SVC.SVC01-07" : [
+            "695fc675fe1865493eedc537"
+          ],
+          "SVC.SVC01-04" : [
+            "695fc675fe1865493eedc534"
+          ],
+          "SVC.SVC06-07" : [
+            "695fc675fe1865493eedc543"
+          ],
+          "SVC.SVC01-05" : [
+            "695fc675fe1865493eedc535"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc547"
+          ],
+          "SVC.SVC06-02" : [
+            "695fc675fe1865493eedc53e"
+          ],
+          "__2100__" : [
+            "695fc675fe1865493eedc530"
+          ],
+          "SVC.SVC07" : [
+            "695fc675fe1865493eedc545"
+          ]
+        },
+        "1000B.REF" : {
+          "__source__" : [
+            "695fc675fe1865493eedbe64"
+          ],
+          "REF02" : [
+            "695fc675fe1865493eedbe62"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedbe5e"
+          ],
+          "REF01" : [
+            "695fc675fe1865493eedbe61"
+          ],
+          "__ST_LOOP__" : [
+            "695fc675fe1865493eedbe60"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedbe5f"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedbe65"
+          ],
+          "REF03" : [
+            "695fc675fe1865493eedbe63"
+          ]
+        },
+        "2100.REF" : {
+          "__source__" : [
+            "695fc675fe1865493eedbb4a"
+          ],
+          "REF02" : [
+            "695fc675fe1865493eedbb47"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedbb43"
+          ],
+          "REF01" : [
+            "695fc675fe1865493eedbb46"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedbb44"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedbb4b"
+          ],
+          "__2100__" : [
+            "695fc675fe1865493eedbb45"
+          ],
+          "REF03" : [
+            "695fc675fe1865493eedbb49"
+          ]
+        },
+        "2100" : {
+          "NM1_QC.NM102" : [
+            "695fc675fe1865493eedc67b"
+          ],
+          "DTM_050.DTM05" : [
+            "695fc675fe1865493eedc68a"
+          ],
+          "CLP.CLP05" : [
+            "695fc675fe1865493eedc670"
+          ],
+          "NM1_QC.NM104" : [
+            "695fc675fe1865493eedc67d"
+          ],
+          "NM1_QC.NM108" : [
+            "695fc675fe1865493eedc681"
+          ],
+          "CLP.CLP03" : [
+            "695fc675fe1865493eedc66e"
+          ],
+          "CLP.CLP07" : [
+            "695fc675fe1865493eedc672"
+          ],
+          "__bucket__" : [
+            "695fc675fe1865493eedc68d"
+          ],
+          "NM1_QC.NM112" : [
+            "695fc675fe1865493eedc685"
+          ],
+          "NM1_QC.NM101" : [
+            "695fc675fe1865493eedc67a"
+          ],
+          "NM1_QC.NM106" : [
+            "695fc675fe1865493eedc67f"
+          ],
+          "__source__" : [
+            "695fc675fe1865493eedc68c"
+          ],
+          "CLP.CLP06" : [
+            "695fc675fe1865493eedc671"
+          ],
+          "CLP.CLP02" : [
+            "695fc675fe1865493eedc66d"
+          ],
+          "CLP.CLP13" : [
+            "695fc675fe1865493eedc678"
+          ],
+          "NM1_QC.NM107" : [
+            "695fc675fe1865493eedc680"
+          ],
+          "__2000__" : [
+            "695fc675fe1865493eedc66b"
+          ],
+          "CLP.CLP09" : [
+            "695fc675fe1865493eedc674"
+          ],
+          "__ID__" : [
+            "695fc675fe1865493eedc669"
+          ],
+          "CLP.CLP10" : [
+            "695fc675fe1865493eedc675"
+          ],
+          "NM1_QC.NM103" : [
+            "695fc675fe1865493eedc67c"
+          ],
+          "DTM_050.DTM06" : [
+            "695fc675fe1865493eedc68b"
+          ],
+          "CLP.CLP12" : [
+            "695fc675fe1865493eedc677"
+          ],
+          "DTM_050.DTM02" : [
+            "695fc675fe1865493eedc687"
+          ],
+          "NM1_QC.NM109" : [
+            "695fc675fe1865493eedc682"
+          ],
+          "CLP.CLP01" : [
+            "695fc675fe1865493eedc66c"
+          ],
+          "CLP.CLP11" : [
+            "695fc675fe1865493eedc676"
+          ],
+          "NM1_QC.NM110" : [
+            "695fc675fe1865493eedc683"
+          ],
+          "DTM_050.DTM03" : [
+            "695fc675fe1865493eedc688"
+          ],
+          "CLP.CLP08" : [
+            "695fc675fe1865493eedc673"
+          ],
+          "DTM_050.DTM01" : [
+            "695fc675fe1865493eedc686"
+          ],
+          "CLP.CLP04" : [
+            "695fc675fe1865493eedc66f"
+          ],
+          "NM1_QC.NM111" : [
+            "695fc675fe1865493eedc684"
+          ],
+          "__INDEX__" : [
+            "695fc675fe1865493eedc66a"
+          ],
+          "NM1_QC.NM105" : [
+            "695fc675fe1865493eedc67e"
+          ],
+          "DTM_050.DTM04" : [
+            "695fc675fe1865493eedc689"
+          ],
+          "CLP.CLP14" : [
+            "695fc675fe1865493eedc679"
+          ]
+        }
+      },
+      "schema" : "prj_695fc5edb81b_tmp"
+    },
+    "destination" : {
+      "schema" : "prj_695fc5edb81b"
+    }
+  },
+  "destination" : {
+    "root" : "abfs://cartographer/",
+    "pattern" : ".+",
+    "encoding" : "UTF-8",
+    "escape" : "\\",
+    "headerless" : false,
+    "quote" : "\"",
+    "recursive" : false,
+    "separator" : ",",
+    "skip" : true,
+    "start" : 0,
+    "trim" : true,
+    "_id" : "695fc687fe1865493eedcd54",
+    "name" : "cc-574360462172229",
+    "label" : "connector-configurations",
+    "description" : "",
+    "engine" : "csv",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "workspace" : {
+      "id" : "695fc44bfe1865493eedb51b",
+      "name" : "My Workspace"
+    },
+    "created" : "2026-01-08T15:00:23.502433646Z",
+    "updated" : "2026-01-08T15:00:37.329977717Z",
+    "parent" : {
+      "id" : "695fc627fe1865493eedb853",
+      "name" : "Azure"
+    }
+  },
+  "destinations" : [
+    {
+      "table" : "Header",
+      "relations" : [
+      ],
+      "pkey" : null
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb823"
+    },
+    "name" : "source",
+    "description" : "",
+    "dataset" : {
+      "id" : "695fc5c4fe1865493eedb81f",
+      "name" : "source"
+    },
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "ontologies",
+    "created" : "2026-01-08T14:57:08.090268747Z",
+    "updated" : "2026-01-08T15:00:21.297463342Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb827"
+    },
+    "name" : "destination",
+    "description" : "",
+    "dataset" : {
+      "id" : "695fc5c4fe1865493eedb821",
+      "name" : "destination"
+    },
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "ontologies",
+    "created" : "2026-01-08T14:57:08.092945269Z",
+    "updated" : "2026-01-08T15:09:46.952717138Z"
+  }
+]

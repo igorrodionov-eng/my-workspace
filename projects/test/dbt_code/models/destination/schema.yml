@@ -1,0 +1,9 @@
+version: 2
+models:
+- name: destination_header
+  description: Header (695fc69afe1865493eedcd67)
+  columns:
+  - name: id
+    description: id (695fc6a3fe1865493eedcd6d)
+  - name: name
+    description: name (695fc8b4697e6c7c0fffaca2)

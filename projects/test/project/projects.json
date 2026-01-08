@@ -1,0 +1,23 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb81b"
+    },
+    "name" : "TEST",
+    "aliases" : [
+    ],
+    "description" : "",
+    "workspace" : {
+      "id" : "695fc44bfe1865493eedb51b",
+      "name" : "My Workspace"
+    },
+    "template" : false,
+    "label" : "projects",
+    "created" : "2026-01-08T14:57:08.077845876Z",
+    "updated" : "2026-01-08T16:25:03.633114073Z",
+    "warehouse" : {
+      "id" : "695fc603fe1865493eedb83b",
+      "name" : "Warehouse"
+    }
+  }
+]

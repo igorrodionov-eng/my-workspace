@@ -1,0 +1,76 @@
+version: 2
+sources:
+- name: prj_695fc5edb81b_tmp
+  tables:
+  - name: 695fc673fe1865493eedb86d
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86d
+  - name: 695fc673fe1865493eedb86e
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86e
+  - name: 695fc673fe1865493eedb86f
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86f
+  - name: 695fc673fe1865493eedb870
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb870
+  - name: 695fc673fe1865493eedb873
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb873
+  - name: 695fc673fe1865493eedb871
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb871
+  - name: 695fc673fe1865493eedb872
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb872
+  - name: 695fc673fe1865493eedb874
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb874
+  - name: 695fc673fe1865493eedb877
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb877
+  - name: 695fc673fe1865493eedb875
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb875
+  - name: 695fc673fe1865493eedb876
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb876
+  - name: 695fc673fe1865493eedb86b
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86b
+  - name: 695fc673fe1865493eedb86a
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86a
+  - name: 695fc673fe1865493eedb86c
+    meta:
+      dagster:
+        asset_key:
+        - 695fc673fe1865493eedb86c
+  schema: '{{ var(''source_schema'') }}'
+  database: '{{ var(''db'') }}'

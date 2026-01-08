@@ -1,0 +1,78 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc6aafe1865493eedcd78"
+    },
+    "om" : {
+      "id" : "695fc5c4fe1865493eedb82b",
+      "name" : "reverse"
+    },
+    "em" : {
+      "id" : "695fc6aafe1865493eedcd75",
+      "name" : "Header"
+    },
+    "status" : "active",
+    "target" : {
+      "entity" : {
+        "id" : "695fc69afe1865493eedcd67",
+        "name" : "Header"
+      },
+      "property" : {
+        "id" : "695fc6a3fe1865493eedcd6d",
+        "name" : "id"
+      }
+    },
+    "aggregate" : false,
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "property-mappings",
+    "source" : {
+      "entity" : {
+        "id" : "695fc673fe1865493eedb86c",
+        "name" : "ST_LOOP"
+      },
+      "property" : {
+        "id" : "695fc676fe1865493eedc76e",
+        "name" : "__ID__"
+      }
+    },
+    "prompt" : "",
+    "transformer" : "",
+    "created" : "2026-01-08T15:00:58.320847163Z",
+    "updated" : "2026-01-08T16:25:03.642944817Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc8db697e6c7c0fffacb4"
+    },
+    "om" : {
+      "id" : "695fc5c4fe1865493eedb82b",
+      "name" : "reverse"
+    },
+    "em" : {
+      "id" : "695fc6aafe1865493eedcd75",
+      "name" : "Header"
+    },
+    "status" : "active",
+    "target" : {
+      "entity" : {
+        "id" : "695fc69afe1865493eedcd67",
+        "name" : "Header"
+      },
+      "property" : {
+        "id" : "695fc8b4697e6c7c0fffaca2",
+        "name" : "name"
+      }
+    },
+    "aggregate" : false,
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "property-mappings",
+    "created" : "2026-01-08T15:10:19.199695057Z",
+    "updated" : "2026-01-08T16:25:03.642944817Z"
+  }
+]

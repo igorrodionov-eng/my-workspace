@@ -1,0 +1,44 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb81f"
+    },
+    "name" : "source",
+    "description" : "",
+    "sources" : [
+      {
+        "id" : "695fc612fe1865493eedb84e",
+        "name" : "source"
+      }
+    ],
+    "use" : "source",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "datasets",
+    "created" : "2026-01-08T14:57:08.085738038Z",
+    "updated" : "2026-01-08T14:58:26.6028546Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc5c4fe1865493eedb821"
+    },
+    "name" : "destination",
+    "description" : "",
+    "sources" : [
+      {
+        "id" : "695fc687fe1865493eedcd5a",
+        "name" : "destination"
+      }
+    ],
+    "use" : "destination",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "datasets",
+    "created" : "2026-01-08T14:57:08.088705975Z",
+    "updated" : "2026-01-08T15:00:23.553245531Z"
+  }
+]

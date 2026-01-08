@@ -1,0 +1,408 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc880"
+    },
+    "name" : "1000A.PER[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86d",
+      "name" : "1000A.PER"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedbcbe",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.862575873Z",
+    "updated" : "2026-01-08T15:00:07.862580674Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc88c"
+    },
+    "name" : "2100.AMT[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb873",
+      "name" : "2100.AMT"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedbc6d",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.873686843Z",
+    "updated" : "2026-01-08T15:00:07.873693943Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc8a3"
+    },
+    "name" : "2110.CAS[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb875",
+      "name" : "2110.CAS"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedb8dc",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.889985231Z",
+    "updated" : "2026-01-08T15:00:07.889989032Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc8b0"
+    },
+    "name" : "2100[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb870",
+      "name" : "2100"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc669",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.905434184Z",
+    "updated" : "2026-01-08T15:00:07.905438184Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc8ca"
+    },
+    "name" : "2110.AMT[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb877",
+      "name" : "2110.AMT"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedbfd1",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.917268184Z",
+    "updated" : "2026-01-08T15:00:07.917274084Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc8e4"
+    },
+    "name" : "2110.DTM[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb876",
+      "name" : "2110.DTM"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc24d",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.931346579Z",
+    "updated" : "2026-01-08T15:00:07.931354579Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc8fb"
+    },
+    "name" : "ISA_LOOP[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86a",
+      "name" : "ISA_LOOP"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc305",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.967762318Z",
+    "updated" : "2026-01-08T15:00:07.967766618Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc907"
+    },
+    "name" : "2100.PER[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb871",
+      "name" : "2100.PER"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc096",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.97587586Z",
+    "updated" : "2026-01-08T15:00:07.975879761Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc926"
+    },
+    "name" : "2000[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86f",
+      "name" : "2000"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedb933",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.988428091Z",
+    "updated" : "2026-01-08T15:00:07.988430991Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc677fe1865493eedc93a"
+    },
+    "name" : "GS_LOOP[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86b",
+      "name" : "GS_LOOP"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc48b",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:07.997747885Z",
+    "updated" : "2026-01-08T15:00:07.997750785Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc678fe1865493eedc94a"
+    },
+    "name" : "2100.REF[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb872",
+      "name" : "2100.REF"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedbb43",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:08.009447879Z",
+    "updated" : "2026-01-08T15:00:08.009452679Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc678fe1865493eedc954"
+    },
+    "name" : "1000B.REF[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86e",
+      "name" : "1000B.REF"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedbe5e",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:08.020756157Z",
+    "updated" : "2026-01-08T15:00:08.020763357Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc678fe1865493eedc95e"
+    },
+    "name" : "2110[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb874",
+      "name" : "2110"
+    },
+    "properties" : [
+      {
+        "id" : "695fc675fe1865493eedc52e",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:08.033551697Z",
+    "updated" : "2026-01-08T15:00:08.033557298Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc678fe1865493eedc965"
+    },
+    "name" : "ST_LOOP[__ID__]",
+    "description" : "",
+    "ontology" : {
+      "id" : "695fc5c4fe1865493eedb823",
+      "name" : "source"
+    },
+    "entity" : {
+      "id" : "695fc673fe1865493eedb86c",
+      "name" : "ST_LOOP"
+    },
+    "properties" : [
+      {
+        "id" : "695fc676fe1865493eedc76e",
+        "name" : "__ID__"
+      }
+    ],
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "identities",
+    "created" : "2026-01-08T15:00:08.078074478Z",
+    "updated" : "2026-01-08T15:00:08.078078279Z"
+  }
+]

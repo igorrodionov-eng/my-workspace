@@ -1,0 +1,27 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc6aafe1865493eedcd75"
+    },
+    "om" : {
+      "id" : "695fc5c4fe1865493eedb82b",
+      "name" : "reverse"
+    },
+    "target" : {
+      "id" : "695fc69afe1865493eedcd67",
+      "name" : "Header"
+    },
+    "status" : "active",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "entity-mappings",
+    "created" : "2026-01-08T15:00:58.247631082Z",
+    "updated" : "2026-01-08T16:25:03.633114073Z",
+    "principal" : {
+      "id" : "695fc673fe1865493eedb86c",
+      "name" : "ST_LOOP"
+    }
+  }
+]

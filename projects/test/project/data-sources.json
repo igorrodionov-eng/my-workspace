@@ -1,0 +1,48 @@
+[
+  {
+    "_id" : {
+      "$oid" : "695fc612fe1865493eedb84e"
+    },
+    "name" : "source",
+    "description" : "",
+    "connector" : {
+      "id" : "695fc612fe1865493eedb848",
+      "name" : "cc-574243479185710"
+    },
+    "context" : {
+      "id" : "695fc612fe1865493eedb84b",
+      "name" : "context-574243504601544"
+    },
+    "include" : ".+",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "data-sources",
+    "created" : "2026-01-08T14:58:26.57482824Z",
+    "updated" : "2026-01-08T14:58:26.574883543Z"
+  },
+  {
+    "_id" : {
+      "$oid" : "695fc687fe1865493eedcd5a"
+    },
+    "name" : "destination",
+    "description" : "",
+    "connector" : {
+      "id" : "695fc687fe1865493eedcd54",
+      "name" : "cc-574360462172229"
+    },
+    "context" : {
+      "id" : "695fc687fe1865493eedcd57",
+      "name" : "context-574360480774575"
+    },
+    "include" : ".+",
+    "project" : {
+      "id" : "695fc5c4fe1865493eedb81b",
+      "name" : "TEST"
+    },
+    "label" : "data-sources",
+    "created" : "2026-01-08T15:00:23.53553893Z",
+    "updated" : "2026-01-08T15:00:23.535547831Z"
+  }
+]
